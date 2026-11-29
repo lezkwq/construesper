@@ -4,13 +4,13 @@ import { ArrowUpRight, ArrowRight, ArrowUp, Menu, X, MapPin, Phone, MessageCircl
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { company, whatsappUrl } from "@/lib/company";
-import house from "@/assets/house.webp.asset.json";
-import interior from "@/assets/interior.webp.asset.json";
-import painting from "@/assets/painting.webp.asset.json";
-import tiles from "@/assets/tiles.webp.asset.json";
-import plumbing from "@/assets/plumbing.webp.asset.json";
-import masonry from "@/assets/masonry.webp.asset.json";
-import drywall from "@/assets/drywall.webp.asset.json";
+import house from "@/assets/house.png";
+import interior from "@/assets/interior.png";
+import painting from "@/assets/painting.png";
+import tiles from "@/assets/tiles.png";
+import plumbing from "@/assets/plumbing.png";
+import masonry from "@/assets/masonry.png";
+import drywall from "@/assets/drywall.png";
 
 const title = "Construesper | Reformas e Construção Civil em Joinville";
 const description = "Serviços de reformas, pintura, hidráulica, pisos, porcelanatos e construção civil em Joinville e região. Entre em contato com a Construesper pelo WhatsApp.";
@@ -25,12 +25,12 @@ export const Route = createFileRoute("/")({
 
 const navigation = [{ label: "Início", id: "inicio" }, { label: "Serviços", id: "servicos" }, { label: "Sobre", id: "sobre" }, { label: "Avaliações", id: "avaliacoes" }, { label: "Contato", id: "contato" }];
 const services = [
-  { name: "Reformas em geral", message: "reformas em geral", image: interior.url, alt: "Ambiente residencial contemporâneo reformado, imagem ilustrativa", description: "Novas possibilidades para transformar e melhorar o seu espaço." },
-  { name: "Pintura", message: "pintura", image: painting.url, alt: "Paredes com pintura uniforme em ambiente residencial, imagem ilustrativa", description: "Cores e acabamentos que fazem a diferença em cada ambiente." },
-  { name: "Pisos e porcelanatos", message: "pisos e porcelanatos", image: tiles.url, alt: "Instalação de porcelanato com niveladores, imagem ilustrativa", description: "Cuidado na colocação para valorizar cada detalhe do seu piso." },
-  { name: "Hidráulica", message: "hidráulica", image: plumbing.url, alt: "Tubulação hidráulica residencial organizada, imagem ilustrativa", description: "Serviços hidráulicos para as necessidades da sua construção ou reforma." },
-  { name: "Alvenaria e pedreiro", message: "alvenaria e serviços de pedreiro", image: masonry.url, alt: "Profissional executando parede de alvenaria, imagem ilustrativa", description: "Do construir ao reformar, atenção à execução da sua obra." },
-  { name: "Drywall e elétrica", message: "drywall e elétrica", image: drywall.url, alt: "Instalação de drywall e pontos elétricos no teto, imagem ilustrativa", description: "Soluções para organizar, renovar e dar acabamento aos ambientes." },
+  { name: "Reformas em geral", message: "reformas em geral", image: interior, alt: "Ambiente residencial contemporâneo reformado, imagem ilustrativa", description: "Novas possibilidades para transformar e melhorar o seu espaço." },
+  { name: "Pintura", message: "pintura", image: painting, alt: "Paredes com pintura uniforme em ambiente residencial, imagem ilustrativa", description: "Cores e acabamentos que fazem a diferença em cada ambiente." },
+  { name: "Pisos e porcelanatos", message: "pisos e porcelanatos", image: tiles, alt: "Instalação de porcelanato com niveladores, imagem ilustrativa", description: "Cuidado na colocação para valorizar cada detalhe do seu piso." },
+  { name: "Hidráulica", message: "hidráulica", image: plumbing, alt: "Tubulação hidráulica residencial organizada, imagem ilustrativa", description: "Serviços hidráulicos para as necessidades da sua construção ou reforma." },
+  { name: "Alvenaria e pedreiro", message: "alvenaria e serviços de pedreiro", image: masonry, alt: "Profissional executando parede de alvenaria, imagem ilustrativa", description: "Do construir ao reformar, atenção à execução da sua obra." },
+  { name: "Drywall e elétrica", message: "drywall e elétrica", image: drywall, alt: "Instalação de drywall e pontos elétricos no teto, imagem ilustrativa", description: "Soluções para organizar, renovar e dar acabamento aos ambientes." },
 ];
 const reviews = ["Super recomendo, ótimo atendimento, equipe de confiança, adorei todo o trabalho.", "Empresa com ótima qualidade nos serviços e com ótimos profissionais.", "Profissionalismo, qualidade e equipe de confiança."];
 const questions = [
@@ -68,7 +68,7 @@ function Index() {
     <div className="site-frame">
       <main>
         <section className="hero" id="inicio" aria-label="Construesper, reformas e acabamentos">
-          <img className="hero-bg" src={house.url} alt="Residência brasileira contemporânea com concreto e vidro — imagem ilustrativa gerada por IA" fetchPriority="high" />
+          <img className="hero-bg" src={house} alt="Residência brasileira contemporânea com concreto e vidro — imagem ilustrativa gerada por IA" fetchPriority="high" />
           <header className="header container">
             <a href="#inicio" aria-label="Construesper — início"><Wordmark /></a>
             <nav className="desktop-nav" aria-label="Navegação principal">{navigation.map(item => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}</nav>
@@ -84,7 +84,7 @@ function Index() {
               <div className="hero-foot"><span className="graphic-mark" aria-hidden="true"><i /><i /><i /><i /></span><p>Construção, reformas<br />e acabamentos.</p></div>
             </div>
             <div className="hero-cards reveal">
-              <a href="#servicos" className="feature-card"><img src={interior.url} alt="Sala residencial com acabamentos contemporâneos — imagem ilustrativa" /><div className="feature-card-content"><div><h3>Soluções para sua reforma</h3><p>Conheça nossos serviços</p></div><RoundArrow /></div></a>
+              <a href="#servicos" className="feature-card"><img src={interior} alt="Sala residencial com acabamentos contemporâneos — imagem ilustrativa" /><div className="feature-card-content"><div><h3>Soluções para sua reforma</h3><p>Conheça nossos serviços</p></div><RoundArrow /></div></a>
               <div className="conversation-card"><Building2 size={21} strokeWidth={1.5} aria-hidden="true" /><h3>Sua obra começa com uma boa conversa.</h3><a href={whatsappUrl()} target="_blank" rel="noopener noreferrer"><span>Fale conosco</span><ArrowUpRight size={20} aria-hidden="true" /></a></div>
             </div>
           </div>
@@ -101,12 +101,12 @@ function Index() {
 
         <section id="sobre" className="about section container">
           <div className="section-heading"><p className="eyebrow">Nossa atuação</p><h2>CADA DETALHE IMPORTA<br className="hidden md:block" /> NA HORA DE TRANSFORMAR<br className="hidden md:block" /> UM AMBIENTE.</h2></div>
-          <div className="about-grid"><div className="about-image"><img src={house.url} alt="Arquitetura residencial contemporânea, imagem ilustrativa" loading="lazy" /><span className="about-image-label">ESPAÇOS QUE INSPIRAM · IMAGEM ILUSTRATIVA</span></div><div><p className="about-intro">A Construesper atua com serviços de construção civil, reformas e acabamentos em Joinville e região. Reunimos diferentes especialidades para atender às necessidades de quem deseja construir, reformar ou melhorar seu espaço.</p><div className="about-detail"><Layers3 aria-hidden="true" /><div className="about-detail-row"><div><h3>Diferentes soluções</h3><p>Serviços que atendem diferentes necessidades de reformas e construção civil.</p></div><a href="#servicos" aria-label="Conhecer os serviços"><RoundArrow /></a></div></div><div className="about-detail"><MessageCircle aria-hidden="true" /><div className="about-detail-row"><div><h3>Contato direto</h3><p>Entre em contato pelo WhatsApp e explique o que você precisa.</p></div><a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" aria-label="Contato direto pelo WhatsApp"><RoundArrow /></a></div></div></div></div>
+          <div className="about-grid"><div className="about-image"><img src={house} alt="Arquitetura residencial contemporânea, imagem ilustrativa" loading="lazy" /><span className="about-image-label">ESPAÇOS QUE INSPIRAM · IMAGEM ILUSTRATIVA</span></div><div><p className="about-intro">A Construesper atua com serviços de construção civil, reformas e acabamentos em Joinville e região. Reunimos diferentes especialidades para atender às necessidades de quem deseja construir, reformar ou melhorar seu espaço.</p><div className="about-detail"><Layers3 aria-hidden="true" /><div className="about-detail-row"><div><h3>Diferentes soluções</h3><p>Serviços que atendem diferentes necessidades de reformas e construção civil.</p></div><a href="#servicos" aria-label="Conhecer os serviços"><RoundArrow /></a></div></div><div className="about-detail"><MessageCircle aria-hidden="true" /><div className="about-detail-row"><div><h3>Contato direto</h3><p>Entre em contato pelo WhatsApp e explique o que você precisa.</p></div><a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" aria-label="Contato direto pelo WhatsApp"><RoundArrow /></a></div></div></div></div>
         </section>
 
         <section id="avaliacoes" className="reviews section"><div className="container"><div className="section-heading"><p className="eyebrow">Confiança que se constrói</p><h2>A CONFIANÇA DOS CLIENTES<br className="hidden md:block" /> TAMBÉM FAZ PARTE<br className="hidden md:block" /> DO TRABALHO.</h2></div><div className="rating-line"><div className="rating-summary"><span className="display">5,0</span><div><Stars /><p>de 5,0 · 7 avaliações no Google</p></div></div><p>Qualidade reconhecida por quem confia.</p></div><div className="review-grid">{reviews.map(review => <article className="review" key={review}><Stars /><blockquote>“{review}”</blockquote><small>Avaliação no Google</small></article>)}</div></div></section>
 
-        <section className="budget"><img className="cover-bg" src={interior.url} alt="Ambiente residencial reformado — imagem ilustrativa" loading="lazy" /><div className="container"><p className="eyebrow">Vamos dar o próximo passo</p><h2>TEM UMA REFORMA<br />EM MENTE?</h2><p>Entre em contato com a Construesper e converse sobre o serviço que você precisa.</p><QuoteButton>Solicitar orçamento pelo WhatsApp</QuoteButton></div><span className="image-caption">Imagem ilustrativa gerada por IA</span></section>
+        <section className="budget"><img className="cover-bg" src={interior} alt="Ambiente residencial reformado — imagem ilustrativa" loading="lazy" /><div className="container"><p className="eyebrow">Vamos dar o próximo passo</p><h2>TEM UMA REFORMA<br />EM MENTE?</h2><p>Entre em contato com a Construesper e converse sobre o serviço que você precisa.</p><QuoteButton>Solicitar orçamento pelo WhatsApp</QuoteButton></div><span className="image-caption">Imagem ilustrativa gerada por IA</span></section>
 
         <section className="faq section container" aria-labelledby="faq-title"><div><p className="eyebrow">Perguntas frequentes</p><h2 id="faq-title">ANTES DE COMEÇAR,<br />VAMOS ESCLARECER.</h2></div><Accordion type="single" collapsible>{questions.map((item, index) => <AccordionItem key={item.question} value={`faq-${index}`}><AccordionTrigger className="faq-trigger">{item.question}</AccordionTrigger><AccordionContent className="faq-answer">{item.answer}</AccordionContent></AccordionItem>)}</Accordion></section>
 
