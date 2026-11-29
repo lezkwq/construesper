@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the public website in the index route with in-page anchors, as the brief explicitly requests one scrolling page.
+- Store confirmed company data and WhatsApp URL construction in a browser-safe shared module so all conversion links use the same source.
+- Keep photographic media in CDN asset pointers and design rules in the global stylesheet to preserve consistent editorial composition.
